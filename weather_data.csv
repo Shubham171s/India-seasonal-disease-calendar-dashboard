@@ -1,0 +1,721 @@
+State,Year,Month,Month_Name,Season,Avg_Temperature,Rainfall_mm,Humidity_percent
+Maharashtra,2023,1,January,Winter,23.62,6.35,62.32
+Maharashtra,2023,2,February,Winter,26.3,2.38,54.56
+Maharashtra,2023,3,March,Summer,27.67,4.88,56.01
+Maharashtra,2023,4,April,Summer,32.62,10.69,56.7
+Maharashtra,2023,5,May,Summer,36.0,16.55,46.82
+Maharashtra,2023,6,June,Monsoon,31.05,132.38,72.25
+Maharashtra,2023,7,July,Monsoon,27.8,244.93,83.12
+Maharashtra,2023,8,August,Monsoon,25.92,218.82,81.66
+Maharashtra,2023,9,September,Monsoon,27.87,175.67,75.0
+Maharashtra,2023,10,October,Post-Monsoon,30.04,63.33,60.46
+Maharashtra,2023,11,November,Post-Monsoon,27.32,16.05,53.65
+Maharashtra,2023,12,December,Winter,25.35,6.4,63.08
+Maharashtra,2024,1,January,Winter,23.41,3.79,61.84
+Maharashtra,2024,2,February,Winter,25.82,2.32,57.95
+Maharashtra,2024,3,March,Summer,27.6,4.98,52.59
+Maharashtra,2024,4,April,Summer,32.49,13.31,52.2
+Maharashtra,2024,5,May,Summer,35.14,16.22,54.7
+Maharashtra,2024,6,June,Monsoon,32.83,189.55,75.95
+Maharashtra,2024,7,July,Monsoon,28.29,350.87,77.88
+Maharashtra,2024,8,August,Monsoon,26.09,181.78,81.25
+Maharashtra,2024,9,September,Monsoon,27.67,129.42,81.29
+Maharashtra,2024,10,October,Post-Monsoon,29.57,52.11,65.43
+Maharashtra,2024,11,November,Post-Monsoon,25.92,23.63,53.75
+Maharashtra,2024,12,December,Winter,25.46,5.82,56.99
+Maharashtra,2025,1,January,Winter,22.52,5.95,62.07
+Maharashtra,2025,2,February,Winter,26.69,3.49,53.74
+Maharashtra,2025,3,March,Summer,28.58,3.08,58.63
+Maharashtra,2025,4,April,Summer,32.37,13.48,47.64
+Maharashtra,2025,5,May,Summer,34.43,17.9,52.3
+Maharashtra,2025,6,June,Monsoon,32.41,184.85,71.72
+Maharashtra,2025,7,July,Monsoon,26.86,315.83,84.61
+Maharashtra,2025,8,August,Monsoon,27.18,290.65,82.94
+Maharashtra,2025,9,September,Monsoon,28.07,143.48,73.25
+Maharashtra,2025,10,October,Post-Monsoon,28.82,43.13,66.36
+Maharashtra,2025,11,November,Post-Monsoon,26.44,20.1,62.08
+Maharashtra,2025,12,December,Winter,23.25,4.73,62.56
+Delhi,2023,1,January,Winter,13.19,14.92,67.9
+Delhi,2023,2,February,Winter,15.98,18.87,65.08
+Delhi,2023,3,March,Summer,23.4,12.23,55.04
+Delhi,2023,4,April,Summer,29.06,6.18,38.39
+Delhi,2023,5,May,Summer,36.92,18.56,30.18
+Delhi,2023,6,June,Monsoon,36.83,50.21,41.27
+Delhi,2023,7,July,Monsoon,35.95,218.96,67.07
+Delhi,2023,8,August,Monsoon,33.03,190.09,75.22
+Delhi,2023,9,September,Monsoon,30.86,90.26,72.43
+Delhi,2023,10,October,Post-Monsoon,27.47,20.23,54.03
+Delhi,2023,11,November,Post-Monsoon,21.59,6.42,59.62
+Delhi,2023,12,December,Winter,14.26,14.98,66.01
+Delhi,2024,1,January,Winter,13.35,14.44,71.1
+Delhi,2024,2,February,Winter,17.01,10.96,59.79
+Delhi,2024,3,March,Summer,24.22,8.44,48.45
+Delhi,2024,4,April,Summer,29.97,6.46,35.42
+Delhi,2024,5,May,Summer,36.52,17.35,29.38
+Delhi,2024,6,June,Monsoon,38.68,55.24,43.32
+Delhi,2024,7,July,Monsoon,35.4,183.86,67.9
+Delhi,2024,8,August,Monsoon,34.01,178.49,74.87
+Delhi,2024,9,September,Monsoon,30.62,105.45,69.78
+Delhi,2024,10,October,Post-Monsoon,26.55,20.15,49.26
+Delhi,2024,11,November,Post-Monsoon,22.44,4.02,56.91
+Delhi,2024,12,December,Winter,14.66,18.93,64.38
+Delhi,2025,1,January,Winter,13.52,15.36,74.25
+Delhi,2025,2,February,Winter,18.13,12.82,63.6
+Delhi,2025,3,March,Summer,23.95,10.33,52.3
+Delhi,2025,4,April,Summer,29.23,3.78,41.97
+Delhi,2025,5,May,Summer,37.2,16.2,30.39
+Delhi,2025,6,June,Monsoon,37.55,68.13,45.97
+Delhi,2025,7,July,Monsoon,36.16,210.23,73.42
+Delhi,2025,8,August,Monsoon,31.75,159.4,81.99
+Delhi,2025,9,September,Monsoon,32.32,70.55,64.01
+Delhi,2025,10,October,Post-Monsoon,28.49,14.06,48.61
+Delhi,2025,11,November,Post-Monsoon,22.15,5.58,56.52
+Delhi,2025,12,December,Winter,14.17,16.91,65.37
+West Bengal,2023,1,January,Winter,18.48,17.22,73.5
+West Bengal,2023,2,February,Winter,23.05,21.89,70.68
+West Bengal,2023,3,March,Summer,25.78,27.62,65.65
+West Bengal,2023,4,April,Summer,29.23,64.19,70.93
+West Bengal,2023,5,May,Summer,33.18,129.44,80.95
+West Bengal,2023,6,June,Monsoon,31.01,261.54,83.93
+West Bengal,2023,7,July,Monsoon,28.09,362.71,84.81
+West Bengal,2023,8,August,Monsoon,27.57,315.31,82.77
+West Bengal,2023,9,September,Monsoon,30.32,254.47,88.15
+West Bengal,2023,10,October,Post-Monsoon,27.61,63.83,82.28
+West Bengal,2023,11,November,Post-Monsoon,23.78,25.6,74.64
+West Bengal,2023,12,December,Winter,20.06,8.77,66.85
+West Bengal,2024,1,January,Winter,20.05,13.35,68.69
+West Bengal,2024,2,February,Winter,22.17,25.23,71.96
+West Bengal,2024,3,March,Summer,27.21,22.75,69.15
+West Bengal,2024,4,April,Summer,31.47,39.2,72.18
+West Bengal,2024,5,May,Summer,33.13,137.34,79.97
+West Bengal,2024,6,June,Monsoon,31.61,228.92,81.94
+West Bengal,2024,7,July,Monsoon,29.93,379.54,90.67
+West Bengal,2024,8,August,Monsoon,30.24,291.97,86.02
+West Bengal,2024,9,September,Monsoon,29.89,218.0,86.02
+West Bengal,2024,10,October,Post-Monsoon,28.89,111.06,76.38
+West Bengal,2024,11,November,Post-Monsoon,23.63,15.13,70.78
+West Bengal,2024,12,December,Winter,17.61,9.79,68.43
+West Bengal,2025,1,January,Winter,18.36,15.82,67.31
+West Bengal,2025,2,February,Winter,20.61,23.87,68.6
+West Bengal,2025,3,March,Summer,25.88,30.4,70.7
+West Bengal,2025,4,April,Summer,29.15,53.69,67.85
+West Bengal,2025,5,May,Summer,30.66,122.26,78.41
+West Bengal,2025,6,June,Monsoon,31.41,283.91,88.76
+West Bengal,2025,7,July,Monsoon,29.05,286.01,89.95
+West Bengal,2025,8,August,Monsoon,28.31,279.38,81.78
+West Bengal,2025,9,September,Monsoon,27.58,255.52,87.36
+West Bengal,2025,10,October,Post-Monsoon,28.59,85.08,74.73
+West Bengal,2025,11,November,Post-Monsoon,22.97,17.0,70.49
+West Bengal,2025,12,December,Winter,19.64,10.96,65.8
+Tamil Nadu,2023,1,January,Winter,28.36,34.28,75.54
+Tamil Nadu,2023,2,February,Winter,28.34,9.52,69.48
+Tamil Nadu,2023,3,March,Summer,29.57,5.77,63.14
+Tamil Nadu,2023,4,April,Summer,30.85,10.91,60.41
+Tamil Nadu,2023,5,May,Summer,35.07,33.67,61.74
+Tamil Nadu,2023,6,June,Monsoon,31.79,39.8,64.73
+Tamil Nadu,2023,7,July,Monsoon,30.02,76.82,70.99
+Tamil Nadu,2023,8,August,Monsoon,30.35,108.11,70.45
+Tamil Nadu,2023,9,September,Monsoon,28.62,129.06,80.03
+Tamil Nadu,2023,10,October,Post-Monsoon,29.07,306.66,81.63
+Tamil Nadu,2023,11,November,Post-Monsoon,25.71,379.91,82.27
+Tamil Nadu,2023,12,December,Winter,26.26,189.62,80.75
+Tamil Nadu,2024,1,January,Winter,26.66,32.58,74.58
+Tamil Nadu,2024,2,February,Winter,28.14,12.65,70.86
+Tamil Nadu,2024,3,March,Summer,31.38,6.22,64.96
+Tamil Nadu,2024,4,April,Summer,30.71,11.41,60.18
+Tamil Nadu,2024,5,May,Summer,32.78,33.29,57.71
+Tamil Nadu,2024,6,June,Monsoon,32.46,48.28,60.23
+Tamil Nadu,2024,7,July,Monsoon,31.94,69.53,68.18
+Tamil Nadu,2024,8,August,Monsoon,30.59,107.74,78.77
+Tamil Nadu,2024,9,September,Monsoon,29.71,141.85,77.82
+Tamil Nadu,2024,10,October,Post-Monsoon,27.03,322.1,88.07
+Tamil Nadu,2024,11,November,Post-Monsoon,28.47,331.65,85.72
+Tamil Nadu,2024,12,December,Winter,26.83,135.67,84.31
+Tamil Nadu,2025,1,January,Winter,28.08,28.72,77.51
+Tamil Nadu,2025,2,February,Winter,28.76,7.62,76.03
+Tamil Nadu,2025,3,March,Summer,30.02,5.98,66.2
+Tamil Nadu,2025,4,April,Summer,33.19,14.0,60.11
+Tamil Nadu,2025,5,May,Summer,35.22,22.64,60.19
+Tamil Nadu,2025,6,June,Monsoon,34.35,50.81,65.73
+Tamil Nadu,2025,7,July,Monsoon,31.4,77.53,69.93
+Tamil Nadu,2025,8,August,Monsoon,29.49,110.35,77.52
+Tamil Nadu,2025,9,September,Monsoon,29.87,140.85,75.91
+Tamil Nadu,2025,10,October,Post-Monsoon,27.98,205.67,85.5
+Tamil Nadu,2025,11,November,Post-Monsoon,26.82,431.42,85.51
+Tamil Nadu,2025,12,December,Winter,24.85,117.87,82.62
+Kerala,2023,1,January,Winter,27.35,15.21,73.84
+Kerala,2023,2,February,Winter,28.6,11.15,79.22
+Kerala,2023,3,March,Summer,29.62,22.46,69.85
+Kerala,2023,4,April,Summer,31.46,73.96,74.71
+Kerala,2023,5,May,Summer,30.94,253.67,86.86
+Kerala,2023,6,June,Monsoon,27.76,555.45,85.84
+Kerala,2023,7,July,Monsoon,26.83,672.78,91.24
+Kerala,2023,8,August,Monsoon,27.22,329.69,89.93
+Kerala,2023,9,September,Monsoon,25.53,264.92,82.56
+Kerala,2023,10,October,Post-Monsoon,25.86,208.04,86.49
+Kerala,2023,11,November,Post-Monsoon,27.74,157.5,86.62
+Kerala,2023,12,December,Winter,26.62,26.14,81.69
+Kerala,2024,1,January,Winter,26.17,25.56,73.12
+Kerala,2024,2,February,Winter,29.41,10.89,79.91
+Kerala,2024,3,March,Summer,29.08,38.87,69.74
+Kerala,2024,4,April,Summer,30.16,102.53,76.23
+Kerala,2024,5,May,Summer,30.39,223.49,81.55
+Kerala,2024,6,June,Monsoon,27.38,630.35,94.01
+Kerala,2024,7,July,Monsoon,24.64,564.58,96.5
+Kerala,2024,8,August,Monsoon,27.17,418.56,91.2
+Kerala,2024,9,September,Monsoon,26.33,219.48,86.64
+Kerala,2024,10,October,Post-Monsoon,26.56,283.55,80.78
+Kerala,2024,11,November,Post-Monsoon,28.42,193.76,83.98
+Kerala,2024,12,December,Winter,27.11,26.57,81.14
+Kerala,2025,1,January,Winter,27.55,15.95,82.11
+Kerala,2025,2,February,Winter,28.97,19.05,78.26
+Kerala,2025,3,March,Summer,29.34,28.53,78.33
+Kerala,2025,4,April,Summer,31.1,58.17,71.26
+Kerala,2025,5,May,Summer,29.63,237.27,86.87
+Kerala,2025,6,June,Monsoon,25.95,633.89,88.81
+Kerala,2025,7,July,Monsoon,27.41,783.43,95.38
+Kerala,2025,8,August,Monsoon,25.91,408.02,87.73
+Kerala,2025,9,September,Monsoon,25.67,329.09,90.13
+Kerala,2025,10,October,Post-Monsoon,28.5,350.46,85.55
+Kerala,2025,11,November,Post-Monsoon,27.81,190.03,85.5
+Kerala,2025,12,December,Winter,26.24,29.11,74.29
+Uttar Pradesh,2023,1,January,Winter,14.36,21.27,69.29
+Uttar Pradesh,2023,2,February,Winter,16.52,16.06,63.58
+Uttar Pradesh,2023,3,March,Summer,20.84,11.03,52.2
+Uttar Pradesh,2023,4,April,Summer,29.82,5.06,41.52
+Uttar Pradesh,2023,5,May,Summer,35.16,15.55,33.77
+Uttar Pradesh,2023,6,June,Monsoon,36.71,54.63,35.29
+Uttar Pradesh,2023,7,July,Monsoon,33.77,268.05,74.04
+Uttar Pradesh,2023,8,August,Monsoon,31.14,211.09,73.15
+Uttar Pradesh,2023,9,September,Monsoon,30.55,158.09,66.92
+Uttar Pradesh,2023,10,October,Post-Monsoon,26.81,37.27,48.48
+Uttar Pradesh,2023,11,November,Post-Monsoon,20.04,5.85,53.97
+Uttar Pradesh,2023,12,December,Winter,14.37,18.26,74.5
+Uttar Pradesh,2024,1,January,Winter,11.94,25.12,71.92
+Uttar Pradesh,2024,2,February,Winter,15.27,14.63,69.8
+Uttar Pradesh,2024,3,March,Summer,21.98,8.97,53.33
+Uttar Pradesh,2024,4,April,Summer,28.22,3.73,34.29
+Uttar Pradesh,2024,5,May,Summer,33.88,11.87,26.39
+Uttar Pradesh,2024,6,June,Monsoon,37.42,56.64,38.46
+Uttar Pradesh,2024,7,July,Monsoon,34.19,246.09,73.68
+Uttar Pradesh,2024,8,August,Monsoon,31.02,220.15,73.41
+Uttar Pradesh,2024,9,September,Monsoon,30.01,130.07,64.77
+Uttar Pradesh,2024,10,October,Post-Monsoon,25.77,23.17,49.61
+Uttar Pradesh,2024,11,November,Post-Monsoon,19.12,4.59,55.03
+Uttar Pradesh,2024,12,December,Winter,14.57,10.85,72.99
+Uttar Pradesh,2025,1,January,Winter,13.38,14.98,75.74
+Uttar Pradesh,2025,2,February,Winter,17.26,11.05,62.77
+Uttar Pradesh,2025,3,March,Summer,22.92,11.49,48.85
+Uttar Pradesh,2025,4,April,Summer,28.13,4.61,37.85
+Uttar Pradesh,2025,5,May,Summer,35.35,13.82,29.63
+Uttar Pradesh,2025,6,June,Monsoon,37.74,50.54,37.52
+Uttar Pradesh,2025,7,July,Monsoon,33.64,309.28,72.12
+Uttar Pradesh,2025,8,August,Monsoon,32.1,206.36,77.47
+Uttar Pradesh,2025,9,September,Monsoon,31.1,126.82,65.69
+Uttar Pradesh,2025,10,October,Post-Monsoon,26.63,21.36,48.22
+Uttar Pradesh,2025,11,November,Post-Monsoon,19.13,4.48,51.2
+Uttar Pradesh,2025,12,December,Winter,15.17,15.84,71.79
+Rajasthan,2023,1,January,Winter,15.87,5.0,50.87
+Rajasthan,2023,2,February,Winter,18.11,5.26,50.45
+Rajasthan,2023,3,March,Summer,23.79,3.88,35.84
+Rajasthan,2023,4,April,Summer,30.59,5.44,28.71
+Rajasthan,2023,5,May,Summer,36.57,12.92,23.06
+Rajasthan,2023,6,June,Monsoon,37.21,22.83,24.53
+Rajasthan,2023,7,July,Monsoon,34.24,79.64,48.87
+Rajasthan,2023,8,August,Monsoon,32.36,120.6,61.97
+Rajasthan,2023,9,September,Monsoon,30.74,60.88,44.1
+Rajasthan,2023,10,October,Post-Monsoon,30.45,11.51,30.98
+Rajasthan,2023,11,November,Post-Monsoon,23.41,6.1,35.17
+Rajasthan,2023,12,December,Winter,15.27,4.01,51.69
+Rajasthan,2024,1,January,Winter,16.29,5.17,55.72
+Rajasthan,2024,2,February,Winter,17.34,5.81,44.87
+Rajasthan,2024,3,March,Summer,23.47,4.78,38.08
+Rajasthan,2024,4,April,Summer,30.23,3.84,29.11
+Rajasthan,2024,5,May,Summer,36.37,10.49,20.0
+Rajasthan,2024,6,June,Monsoon,37.94,30.59,23.52
+Rajasthan,2024,7,July,Monsoon,34.51,78.06,47.63
+Rajasthan,2024,8,August,Monsoon,34.47,134.01,61.1
+Rajasthan,2024,9,September,Monsoon,31.26,66.53,47.6
+Rajasthan,2024,10,October,Post-Monsoon,29.29,14.74,31.12
+Rajasthan,2024,11,November,Post-Monsoon,21.55,6.29,35.31
+Rajasthan,2024,12,December,Winter,17.4,3.87,52.31
+Rajasthan,2025,1,January,Winter,16.32,4.04,50.66
+Rajasthan,2025,2,February,Winter,18.72,5.22,51.42
+Rajasthan,2025,3,March,Summer,22.92,5.89,35.02
+Rajasthan,2025,4,April,Summer,29.99,3.99,31.15
+Rajasthan,2025,5,May,Summer,37.5,10.14,20.59
+Rajasthan,2025,6,June,Monsoon,39.13,28.06,31.17
+Rajasthan,2025,7,July,Monsoon,34.82,92.62,51.63
+Rajasthan,2025,8,August,Monsoon,32.4,172.28,58.03
+Rajasthan,2025,9,September,Monsoon,31.2,74.38,43.84
+Rajasthan,2025,10,October,Post-Monsoon,29.13,18.66,33.24
+Rajasthan,2025,11,November,Post-Monsoon,20.85,6.32,33.28
+Rajasthan,2025,12,December,Winter,15.5,3.92,52.94
+Karnataka,2023,1,January,Winter,23.36,5.1,63.94
+Karnataka,2023,2,February,Winter,25.87,3.96,56.12
+Karnataka,2023,3,March,Summer,27.25,11.46,50.34
+Karnataka,2023,4,April,Summer,30.21,34.72,61.77
+Karnataka,2023,5,May,Summer,31.53,95.42,61.11
+Karnataka,2023,6,June,Monsoon,29.04,116.47,73.97
+Karnataka,2023,7,July,Monsoon,26.89,157.99,77.29
+Karnataka,2023,8,August,Monsoon,26.67,192.44,79.41
+Karnataka,2023,9,September,Monsoon,27.58,153.85,73.52
+Karnataka,2023,10,October,Post-Monsoon,26.54,121.34,78.08
+Karnataka,2023,11,November,Post-Monsoon,25.25,56.43,67.62
+Karnataka,2023,12,December,Winter,24.34,11.88,62.86
+Karnataka,2024,1,January,Winter,23.02,5.33,55.18
+Karnataka,2024,2,February,Winter,26.12,6.3,58.65
+Karnataka,2024,3,March,Summer,28.59,12.53,57.07
+Karnataka,2024,4,April,Summer,28.96,31.37,59.07
+Karnataka,2024,5,May,Summer,31.77,91.35,69.34
+Karnataka,2024,6,June,Monsoon,29.28,145.58,71.13
+Karnataka,2024,7,July,Monsoon,27.45,240.67,76.25
+Karnataka,2024,8,August,Monsoon,27.26,207.73,78.19
+Karnataka,2024,9,September,Monsoon,27.27,140.91,71.55
+Karnataka,2024,10,October,Post-Monsoon,26.51,177.26,69.05
+Karnataka,2024,11,November,Post-Monsoon,24.5,56.33,68.37
+Karnataka,2024,12,December,Winter,24.26,13.62,60.47
+Karnataka,2025,1,January,Winter,23.71,4.86,57.25
+Karnataka,2025,2,February,Winter,24.86,3.92,54.76
+Karnataka,2025,3,March,Summer,28.0,9.51,59.15
+Karnataka,2025,4,April,Summer,29.59,31.45,59.32
+Karnataka,2025,5,May,Summer,30.54,87.85,61.78
+Karnataka,2025,6,June,Monsoon,29.38,118.38,74.15
+Karnataka,2025,7,July,Monsoon,24.76,259.62,80.02
+Karnataka,2025,8,August,Monsoon,26.29,125.84,80.5
+Karnataka,2025,9,September,Monsoon,26.13,185.82,73.05
+Karnataka,2025,10,October,Post-Monsoon,26.07,108.29,73.72
+Karnataka,2025,11,November,Post-Monsoon,25.19,44.37,70.76
+Karnataka,2025,12,December,Winter,22.86,15.22,61.41
+Gujarat,2023,1,January,Winter,19.7,5.18,54.55
+Gujarat,2023,2,February,Winter,21.05,3.65,56.46
+Gujarat,2023,3,March,Summer,26.62,2.59,46.44
+Gujarat,2023,4,April,Summer,31.73,3.58,34.56
+Gujarat,2023,5,May,Summer,36.65,10.95,27.27
+Gujarat,2023,6,June,Monsoon,34.17,67.09,56.72
+Gujarat,2023,7,July,Monsoon,28.56,190.62,78.0
+Gujarat,2023,8,August,Monsoon,28.04,240.16,75.38
+Gujarat,2023,9,September,Monsoon,28.8,84.59,70.22
+Gujarat,2023,10,October,Post-Monsoon,32.07,23.96,48.97
+Gujarat,2023,11,November,Post-Monsoon,27.5,4.11,45.93
+Gujarat,2023,12,December,Winter,22.19,2.12,50.86
+Gujarat,2024,1,January,Winter,19.12,3.58,54.81
+Gujarat,2024,2,February,Winter,22.25,2.86,55.93
+Gujarat,2024,3,March,Summer,27.95,2.72,42.59
+Gujarat,2024,4,April,Summer,31.64,5.27,35.68
+Gujarat,2024,5,May,Summer,36.37,9.46,32.52
+Gujarat,2024,6,June,Monsoon,34.81,70.13,59.48
+Gujarat,2024,7,July,Monsoon,30.79,196.02,78.68
+Gujarat,2024,8,August,Monsoon,28.96,272.08,81.0
+Gujarat,2024,9,September,Monsoon,29.78,71.35,65.69
+Gujarat,2024,10,October,Post-Monsoon,31.12,21.6,47.58
+Gujarat,2024,11,November,Post-Monsoon,25.92,6.0,52.84
+Gujarat,2024,12,December,Winter,21.08,2.41,52.72
+Gujarat,2025,1,January,Winter,18.56,6.24,54.18
+Gujarat,2025,2,February,Winter,22.23,2.59,52.54
+Gujarat,2025,3,March,Summer,27.45,3.59,42.06
+Gujarat,2025,4,April,Summer,30.53,3.91,42.0
+Gujarat,2025,5,May,Summer,37.12,10.58,33.01
+Gujarat,2025,6,June,Monsoon,35.5,64.42,59.14
+Gujarat,2025,7,July,Monsoon,29.76,232.47,75.19
+Gujarat,2025,8,August,Monsoon,27.64,175.95,80.38
+Gujarat,2025,9,September,Monsoon,28.75,106.19,65.45
+Gujarat,2025,10,October,Post-Monsoon,30.67,17.46,48.56
+Gujarat,2025,11,November,Post-Monsoon,27.66,4.39,48.66
+Gujarat,2025,12,December,Winter,20.93,3.29,59.37
+Punjab,2023,1,January,Winter,12.7,24.87,67.31
+Punjab,2023,2,February,Winter,14.29,26.43,60.51
+Punjab,2023,3,March,Summer,20.99,21.16,50.34
+Punjab,2023,4,April,Summer,28.81,7.64,33.75
+Punjab,2023,5,May,Summer,34.68,14.96,29.88
+Punjab,2023,6,June,Monsoon,36.8,25.44,38.19
+Punjab,2023,7,July,Monsoon,34.9,167.52,62.72
+Punjab,2023,8,August,Monsoon,32.27,164.99,67.92
+Punjab,2023,9,September,Monsoon,32.25,62.57,66.5
+Punjab,2023,10,October,Post-Monsoon,26.84,12.17,45.42
+Punjab,2023,11,November,Post-Monsoon,21.12,5.7,53.07
+Punjab,2023,12,December,Winter,13.48,22.31,71.49
+Punjab,2024,1,January,Winter,11.25,29.81,69.21
+Punjab,2024,2,February,Winter,16.46,31.66,60.39
+Punjab,2024,3,March,Summer,21.62,25.1,48.81
+Punjab,2024,4,April,Summer,28.2,12.49,33.34
+Punjab,2024,5,May,Summer,34.59,13.18,32.24
+Punjab,2024,6,June,Monsoon,38.41,38.0,34.74
+Punjab,2024,7,July,Monsoon,35.09,181.01,63.19
+Punjab,2024,8,August,Monsoon,32.99,130.0,72.96
+Punjab,2024,9,September,Monsoon,30.19,61.79,57.77
+Punjab,2024,10,October,Post-Monsoon,27.59,13.56,47.25
+Punjab,2024,11,November,Post-Monsoon,18.7,4.45,50.39
+Punjab,2024,12,December,Winter,13.87,17.83,69.26
+Punjab,2025,1,January,Winter,13.16,32.09,69.33
+Punjab,2025,2,February,Winter,13.57,30.55,60.21
+Punjab,2025,3,March,Summer,22.12,20.35,56.39
+Punjab,2025,4,April,Summer,28.9,12.99,36.51
+Punjab,2025,5,May,Summer,34.8,14.12,27.8
+Punjab,2025,6,June,Monsoon,37.38,36.73,39.84
+Punjab,2025,7,July,Monsoon,34.8,142.6,64.21
+Punjab,2025,8,August,Monsoon,32.71,151.79,68.1
+Punjab,2025,9,September,Monsoon,30.56,69.79,59.96
+Punjab,2025,10,October,Post-Monsoon,26.2,10.88,40.18
+Punjab,2025,11,November,Post-Monsoon,21.46,4.78,48.84
+Punjab,2025,12,December,Winter,13.54,16.62,72.5
+Madhya Pradesh,2023,1,January,Winter,16.86,11.3,64.18
+Madhya Pradesh,2023,2,February,Winter,20.14,12.67,57.67
+Madhya Pradesh,2023,3,March,Summer,25.34,8.0,52.91
+Madhya Pradesh,2023,4,April,Summer,30.2,6.33,36.5
+Madhya Pradesh,2023,5,May,Summer,36.32,10.08,25.31
+Madhya Pradesh,2023,6,June,Monsoon,34.03,66.58,38.86
+Madhya Pradesh,2023,7,July,Monsoon,29.84,254.82,70.58
+Madhya Pradesh,2023,8,August,Monsoon,29.41,319.87,82.28
+Madhya Pradesh,2023,9,September,Monsoon,30.48,120.65,68.96
+Madhya Pradesh,2023,10,October,Post-Monsoon,28.77,44.7,48.54
+Madhya Pradesh,2023,11,November,Post-Monsoon,22.95,8.35,45.24
+Madhya Pradesh,2023,12,December,Winter,17.11,10.56,62.8
+Madhya Pradesh,2024,1,January,Winter,14.77,18.4,62.66
+Madhya Pradesh,2024,2,February,Winter,17.89,12.33,62.56
+Madhya Pradesh,2024,3,March,Summer,26.09,11.86,49.55
+Madhya Pradesh,2024,4,April,Summer,31.15,3.76,34.08
+Madhya Pradesh,2024,5,May,Summer,35.62,8.56,30.23
+Madhya Pradesh,2024,6,June,Monsoon,34.99,59.89,39.2
+Madhya Pradesh,2024,7,July,Monsoon,29.55,208.79,78.51
+Madhya Pradesh,2024,8,August,Monsoon,27.99,256.97,78.92
+Madhya Pradesh,2024,9,September,Monsoon,29.97,136.3,71.78
+Madhya Pradesh,2024,10,October,Post-Monsoon,28.2,34.41,55.79
+Madhya Pradesh,2024,11,November,Post-Monsoon,22.89,10.95,51.51
+Madhya Pradesh,2024,12,December,Winter,18.1,11.25,65.37
+Madhya Pradesh,2025,1,January,Winter,16.59,16.62,66.19
+Madhya Pradesh,2025,2,February,Winter,19.76,7.95,61.81
+Madhya Pradesh,2025,3,March,Summer,26.12,7.18,51.26
+Madhya Pradesh,2025,4,April,Summer,29.89,4.51,37.44
+Madhya Pradesh,2025,5,May,Summer,34.98,11.91,31.32
+Madhya Pradesh,2025,6,June,Monsoon,35.02,56.31,39.87
+Madhya Pradesh,2025,7,July,Monsoon,29.35,360.84,76.32
+Madhya Pradesh,2025,8,August,Monsoon,27.28,280.9,78.4
+Madhya Pradesh,2025,9,September,Monsoon,29.84,114.63,72.61
+Madhya Pradesh,2025,10,October,Post-Monsoon,28.12,51.11,50.42
+Madhya Pradesh,2025,11,November,Post-Monsoon,22.4,12.59,44.03
+Madhya Pradesh,2025,12,December,Winter,18.31,11.13,57.68
+Andhra Pradesh,2023,1,January,Winter,24.4,11.25,65.67
+Andhra Pradesh,2023,2,February,Winter,27.25,9.08,69.21
+Andhra Pradesh,2023,3,March,Summer,28.64,12.23,69.73
+Andhra Pradesh,2023,4,April,Summer,34.41,23.0,58.3
+Andhra Pradesh,2023,5,May,Summer,35.77,35.74,55.22
+Andhra Pradesh,2023,6,June,Monsoon,31.47,59.59,67.7
+Andhra Pradesh,2023,7,July,Monsoon,29.55,116.1,69.74
+Andhra Pradesh,2023,8,August,Monsoon,30.49,133.8,73.51
+Andhra Pradesh,2023,9,September,Monsoon,27.99,188.3,77.94
+Andhra Pradesh,2023,10,October,Post-Monsoon,27.16,149.89,79.8
+Andhra Pradesh,2023,11,November,Post-Monsoon,26.46,86.4,79.51
+Andhra Pradesh,2023,12,December,Winter,22.95,19.19,74.44
+Andhra Pradesh,2024,1,January,Winter,24.76,10.83,68.98
+Andhra Pradesh,2024,2,February,Winter,26.32,12.9,67.09
+Andhra Pradesh,2024,3,March,Summer,31.18,8.38,62.13
+Andhra Pradesh,2024,4,April,Summer,31.59,21.82,60.69
+Andhra Pradesh,2024,5,May,Summer,36.09,49.2,64.68
+Andhra Pradesh,2024,6,June,Monsoon,31.06,73.27,67.77
+Andhra Pradesh,2024,7,July,Monsoon,29.81,144.82,74.61
+Andhra Pradesh,2024,8,August,Monsoon,29.38,109.02,69.33
+Andhra Pradesh,2024,9,September,Monsoon,30.26,171.2,78.97
+Andhra Pradesh,2024,10,October,Post-Monsoon,27.94,154.08,74.25
+Andhra Pradesh,2024,11,November,Post-Monsoon,26.56,95.82,72.01
+Andhra Pradesh,2024,12,December,Winter,23.97,14.77,70.82
+Andhra Pradesh,2025,1,January,Winter,24.31,11.79,68.1
+Andhra Pradesh,2025,2,February,Winter,26.87,7.07,63.72
+Andhra Pradesh,2025,3,March,Summer,29.68,9.88,66.0
+Andhra Pradesh,2025,4,April,Summer,32.37,22.34,65.6
+Andhra Pradesh,2025,5,May,Summer,35.84,36.19,59.81
+Andhra Pradesh,2025,6,June,Monsoon,30.81,50.71,69.87
+Andhra Pradesh,2025,7,July,Monsoon,27.93,119.92,73.18
+Andhra Pradesh,2025,8,August,Monsoon,29.61,145.01,69.1
+Andhra Pradesh,2025,9,September,Monsoon,28.48,161.7,71.88
+Andhra Pradesh,2025,10,October,Post-Monsoon,27.55,143.98,73.79
+Andhra Pradesh,2025,11,November,Post-Monsoon,25.69,77.96,75.68
+Andhra Pradesh,2025,12,December,Winter,24.57,23.61,67.0
+Manipur,2023,1,January,Winter,9.0,15.25,73.36
+Manipur,2023,2,February,Winter,13.62,17.97,74.36
+Manipur,2023,3,March,Summer,15.66,51.24,74.09
+Manipur,2023,4,April,Summer,22.11,101.56,79.02
+Manipur,2023,5,May,Summer,22.52,214.0,77.8
+Manipur,2023,6,June,Monsoon,25.18,288.0,90.17
+Manipur,2023,7,July,Monsoon,24.86,336.71,88.26
+Manipur,2023,8,August,Monsoon,25.69,202.22,81.6
+Manipur,2023,9,September,Monsoon,23.24,159.15,87.72
+Manipur,2023,10,October,Post-Monsoon,20.16,154.26,78.37
+Manipur,2023,11,November,Post-Monsoon,15.05,46.95,75.59
+Manipur,2023,12,December,Winter,10.99,20.66,72.19
+Manipur,2024,1,January,Winter,9.19,25.96,76.75
+Manipur,2024,2,February,Winter,13.45,20.49,71.8
+Manipur,2024,3,March,Summer,15.72,35.92,69.58
+Manipur,2024,4,April,Summer,20.89,109.89,78.27
+Manipur,2024,5,May,Summer,23.73,171.95,80.46
+Manipur,2024,6,June,Monsoon,23.61,361.93,82.4
+Manipur,2024,7,July,Monsoon,26.1,324.63,87.39
+Manipur,2024,8,August,Monsoon,25.68,267.84,89.73
+Manipur,2024,9,September,Monsoon,25.2,190.61,81.77
+Manipur,2024,10,October,Post-Monsoon,21.28,149.69,77.11
+Manipur,2024,11,November,Post-Monsoon,16.37,43.16,76.33
+Manipur,2024,12,December,Winter,9.89,22.59,74.09
+Manipur,2025,1,January,Winter,9.04,16.85,76.71
+Manipur,2025,2,February,Winter,12.04,30.32,69.92
+Manipur,2025,3,March,Summer,16.24,61.12,71.45
+Manipur,2025,4,April,Summer,21.04,82.4,76.93
+Manipur,2025,5,May,Summer,21.99,168.24,86.69
+Manipur,2025,6,June,Monsoon,23.27,306.33,85.25
+Manipur,2025,7,July,Monsoon,25.82,241.34,92.7
+Manipur,2025,8,August,Monsoon,24.86,227.24,81.73
+Manipur,2025,9,September,Monsoon,23.01,202.37,82.37
+Manipur,2025,10,October,Post-Monsoon,21.99,115.02,77.49
+Manipur,2025,11,November,Post-Monsoon,16.35,44.96,70.67
+Manipur,2025,12,December,Winter,10.0,14.44,72.36
+Assam,2023,1,January,Winter,15.49,14.77,78.44
+Assam,2023,2,February,Winter,17.92,21.02,77.68
+Assam,2023,3,March,Summer,21.12,46.03,71.7
+Assam,2023,4,April,Summer,24.67,122.24,82.37
+Assam,2023,5,May,Summer,26.62,154.65,81.52
+Assam,2023,6,June,Monsoon,30.3,275.81,88.07
+Assam,2023,7,July,Monsoon,28.62,284.04,94.87
+Assam,2023,8,August,Monsoon,31.4,203.86,92.52
+Assam,2023,9,September,Monsoon,29.42,280.77,85.55
+Assam,2023,10,October,Post-Monsoon,26.05,139.06,83.67
+Assam,2023,11,November,Post-Monsoon,19.92,21.54,74.08
+Assam,2023,12,December,Winter,16.61,8.21,74.73
+Assam,2024,1,January,Winter,16.41,11.35,76.73
+Assam,2024,2,February,Winter,16.83,24.42,70.77
+Assam,2024,3,March,Summer,22.58,72.17,78.45
+Assam,2024,4,April,Summer,26.55,119.8,79.18
+Assam,2024,5,May,Summer,29.11,208.47,77.3
+Assam,2024,6,June,Monsoon,30.29,345.25,89.77
+Assam,2024,7,July,Monsoon,29.15,394.32,88.94
+Assam,2024,8,August,Monsoon,30.45,221.55,89.58
+Assam,2024,9,September,Monsoon,30.5,167.65,90.77
+Assam,2024,10,October,Post-Monsoon,25.72,171.14,84.82
+Assam,2024,11,November,Post-Monsoon,21.2,34.29,79.79
+Assam,2024,12,December,Winter,15.71,8.96,74.68
+Assam,2025,1,January,Winter,15.92,17.36,77.98
+Assam,2025,2,February,Winter,16.81,23.81,70.2
+Assam,2025,3,March,Summer,22.13,42.21,72.25
+Assam,2025,4,April,Summer,25.6,112.52,79.95
+Assam,2025,5,May,Summer,27.67,193.84,79.38
+Assam,2025,6,June,Monsoon,28.62,259.27,83.73
+Assam,2025,7,July,Monsoon,30.31,396.33,91.19
+Assam,2025,8,August,Monsoon,29.89,269.08,91.63
+Assam,2025,9,September,Monsoon,29.06,227.13,81.26
+Assam,2025,10,October,Post-Monsoon,25.52,129.94,80.99
+Assam,2025,11,November,Post-Monsoon,21.24,30.6,77.08
+Assam,2025,12,December,Winter,16.79,11.88,75.18
+Odisha,2023,1,January,Winter,22.37,10.66,66.96
+Odisha,2023,2,February,Winter,22.52,21.77,71.98
+Odisha,2023,3,March,Summer,27.23,25.12,60.6
+Odisha,2023,4,April,Summer,33.3,27.33,61.01
+Odisha,2023,5,May,Summer,34.96,51.24,65.85
+Odisha,2023,6,June,Monsoon,31.42,177.27,78.39
+Odisha,2023,7,July,Monsoon,28.43,319.86,87.16
+Odisha,2023,8,August,Monsoon,27.32,293.92,82.22
+Odisha,2023,9,September,Monsoon,28.04,254.99,79.81
+Odisha,2023,10,October,Post-Monsoon,29.08,112.54,74.07
+Odisha,2023,11,November,Post-Monsoon,25.2,25.62,74.63
+Odisha,2023,12,December,Winter,20.95,11.84,68.5
+Odisha,2024,1,January,Winter,19.63,16.2,74.51
+Odisha,2024,2,February,Winter,24.3,23.83,71.84
+Odisha,2024,3,March,Summer,27.18,16.54,66.11
+Odisha,2024,4,April,Summer,31.73,36.12,69.0
+Odisha,2024,5,May,Summer,34.56,50.53,70.81
+Odisha,2024,6,June,Monsoon,31.32,179.04,77.24
+Odisha,2024,7,July,Monsoon,29.5,227.2,86.24
+Odisha,2024,8,August,Monsoon,27.86,326.11,82.68
+Odisha,2024,9,September,Monsoon,29.71,280.07,80.17
+Odisha,2024,10,October,Post-Monsoon,27.79,71.42,79.42
+Odisha,2024,11,November,Post-Monsoon,25.32,30.84,67.32
+Odisha,2024,12,December,Winter,20.67,10.57,67.97
+Odisha,2025,1,January,Winter,22.46,11.73,71.95
+Odisha,2025,2,February,Winter,23.71,19.14,70.18
+Odisha,2025,3,March,Summer,28.58,25.9,61.28
+Odisha,2025,4,April,Summer,30.81,34.04,65.78
+Odisha,2025,5,May,Summer,34.32,44.86,63.86
+Odisha,2025,6,June,Monsoon,33.18,122.27,76.23
+Odisha,2025,7,July,Monsoon,28.18,273.9,80.69
+Odisha,2025,8,August,Monsoon,28.06,229.58,89.0
+Odisha,2025,9,September,Monsoon,28.2,235.52,86.8
+Odisha,2025,10,October,Post-Monsoon,29.45,101.98,76.24
+Odisha,2025,11,November,Post-Monsoon,24.5,33.05,74.94
+Odisha,2025,12,December,Winter,21.49,10.35,70.31
+Jharkhand,2023,1,January,Winter,15.9,14.72,68.62
+Jharkhand,2023,2,February,Winter,20.37,16.1,66.9
+Jharkhand,2023,3,March,Summer,24.1,20.43,50.97
+Jharkhand,2023,4,April,Summer,29.85,34.61,46.48
+Jharkhand,2023,5,May,Summer,34.49,70.64,46.27
+Jharkhand,2023,6,June,Monsoon,31.2,140.94,54.52
+Jharkhand,2023,7,July,Monsoon,29.48,376.86,80.4
+Jharkhand,2023,8,August,Monsoon,29.03,283.52,83.24
+Jharkhand,2023,9,September,Monsoon,26.77,230.63,72.28
+Jharkhand,2023,10,October,Post-Monsoon,27.98,93.54,64.09
+Jharkhand,2023,11,November,Post-Monsoon,20.61,17.64,52.63
+Jharkhand,2023,12,December,Winter,16.58,7.53,69.37
+Jharkhand,2024,1,January,Winter,16.16,17.67,66.97
+Jharkhand,2024,2,February,Winter,18.84,21.21,65.16
+Jharkhand,2024,3,March,Summer,26.26,19.96,59.92
+Jharkhand,2024,4,April,Summer,31.05,24.75,52.31
+Jharkhand,2024,5,May,Summer,32.85,71.43,40.81
+Jharkhand,2024,6,June,Monsoon,33.13,183.13,61.06
+Jharkhand,2024,7,July,Monsoon,28.87,264.84,75.81
+Jharkhand,2024,8,August,Monsoon,27.71,225.15,83.95
+Jharkhand,2024,9,September,Monsoon,27.54,257.07,77.41
+Jharkhand,2024,10,October,Post-Monsoon,27.97,62.36,65.62
+Jharkhand,2024,11,November,Post-Monsoon,23.27,19.84,56.06
+Jharkhand,2024,12,December,Winter,17.79,8.05,65.03
+Jharkhand,2025,1,January,Winter,15.7,15.76,66.68
+Jharkhand,2025,2,February,Winter,17.7,14.31,61.35
+Jharkhand,2025,3,March,Summer,26.39,20.59,59.66
+Jharkhand,2025,4,April,Summer,29.8,26.61,48.06
+Jharkhand,2025,5,May,Summer,33.82,45.8,43.41
+Jharkhand,2025,6,June,Monsoon,31.15,160.76,59.5
+Jharkhand,2025,7,July,Monsoon,26.96,221.04,82.81
+Jharkhand,2025,8,August,Monsoon,27.88,205.77,86.95
+Jharkhand,2025,9,September,Monsoon,26.67,223.4,80.84
+Jharkhand,2025,10,October,Post-Monsoon,26.22,62.83,58.21
+Jharkhand,2025,11,November,Post-Monsoon,21.41,15.21,56.92
+Jharkhand,2025,12,December,Winter,15.69,10.06,69.97
+Chhattisgarh,2023,1,January,Winter,18.94,16.04,63.06
+Chhattisgarh,2023,2,February,Winter,21.37,15.24,61.26
+Chhattisgarh,2023,3,March,Summer,24.89,18.48,51.5
+Chhattisgarh,2023,4,April,Summer,30.08,18.41,41.14
+Chhattisgarh,2023,5,May,Summer,35.98,57.01,40.69
+Chhattisgarh,2023,6,June,Monsoon,30.53,142.45,59.81
+Chhattisgarh,2023,7,July,Monsoon,26.56,282.44,84.6
+Chhattisgarh,2023,8,August,Monsoon,25.91,306.36,80.15
+Chhattisgarh,2023,9,September,Monsoon,26.54,168.94,81.76
+Chhattisgarh,2023,10,October,Post-Monsoon,28.9,89.3,61.88
+Chhattisgarh,2023,11,November,Post-Monsoon,21.83,15.43,51.54
+Chhattisgarh,2023,12,December,Winter,19.03,7.59,61.88
+Chhattisgarh,2024,1,January,Winter,16.95,13.42,67.37
+Chhattisgarh,2024,2,February,Winter,20.93,13.88,60.94
+Chhattisgarh,2024,3,March,Summer,25.88,17.57,55.92
+Chhattisgarh,2024,4,April,Summer,32.37,23.44,40.15
+Chhattisgarh,2024,5,May,Summer,35.56,48.13,35.55
+Chhattisgarh,2024,6,June,Monsoon,33.02,108.46,64.02
+Chhattisgarh,2024,7,July,Monsoon,27.88,357.17,83.59
+Chhattisgarh,2024,8,August,Monsoon,28.19,324.6,84.14
+Chhattisgarh,2024,9,September,Monsoon,26.7,202.21,73.5
+Chhattisgarh,2024,10,October,Post-Monsoon,28.71,70.51,63.8
+Chhattisgarh,2024,11,November,Post-Monsoon,21.63,11.26,54.16
+Chhattisgarh,2024,12,December,Winter,16.72,7.43,57.12
+Chhattisgarh,2025,1,January,Winter,19.37,17.14,63.53
+Chhattisgarh,2025,2,February,Winter,20.39,13.65,64.75
+Chhattisgarh,2025,3,March,Summer,26.48,12.17,48.74
+Chhattisgarh,2025,4,April,Summer,29.8,21.92,44.64
+Chhattisgarh,2025,5,May,Summer,34.3,35.63,33.82
+Chhattisgarh,2025,6,June,Monsoon,33.4,131.59,62.69
+Chhattisgarh,2025,7,July,Monsoon,28.37,306.62,79.06
+Chhattisgarh,2025,8,August,Monsoon,25.86,320.7,85.75
+Chhattisgarh,2025,9,September,Monsoon,28.43,203.64,72.42
+Chhattisgarh,2025,10,October,Post-Monsoon,29.41,82.55,59.93
+Chhattisgarh,2025,11,November,Post-Monsoon,24.44,15.92,52.82
+Chhattisgarh,2025,12,December,Winter,18.74,11.87,63.56
+Himachal Pradesh,2023,1,January,Winter,3.88,54.18,74.28
+Himachal Pradesh,2023,2,February,Winter,6.17,50.78,67.32
+Himachal Pradesh,2023,3,March,Summer,11.82,53.39,64.43
+Himachal Pradesh,2023,4,April,Summer,16.22,23.19,46.97
+Himachal Pradesh,2023,5,May,Summer,23.16,32.62,42.86
+Himachal Pradesh,2023,6,June,Monsoon,24.95,60.84,58.47
+Himachal Pradesh,2023,7,July,Monsoon,23.26,85.13,74.55
+Himachal Pradesh,2023,8,August,Monsoon,20.88,132.57,76.28
+Himachal Pradesh,2023,9,September,Monsoon,19.83,76.56,64.77
+Himachal Pradesh,2023,10,October,Post-Monsoon,14.14,38.72,62.37
+Himachal Pradesh,2023,11,November,Post-Monsoon,7.63,11.98,54.32
+Himachal Pradesh,2023,12,December,Winter,5.68,59.53,65.14
+Himachal Pradesh,2024,1,January,Winter,5.02,72.27,72.33
+Himachal Pradesh,2024,2,February,Winter,7.13,57.98,68.08
+Himachal Pradesh,2024,3,March,Summer,11.39,51.95,61.89
+Himachal Pradesh,2024,4,April,Summer,18.12,32.45,52.61
+Himachal Pradesh,2024,5,May,Summer,20.98,29.31,40.09
+Himachal Pradesh,2024,6,June,Monsoon,23.24,56.79,59.92
+Himachal Pradesh,2024,7,July,Monsoon,20.8,94.09,75.0
+Himachal Pradesh,2024,8,August,Monsoon,20.11,113.64,76.33
+Himachal Pradesh,2024,9,September,Monsoon,19.35,56.9,66.55
+Himachal Pradesh,2024,10,October,Post-Monsoon,14.85,30.98,53.05
+Himachal Pradesh,2024,11,November,Post-Monsoon,9.78,10.82,60.46
+Himachal Pradesh,2024,12,December,Winter,4.11,63.74,66.68
+Himachal Pradesh,2025,1,January,Winter,4.48,47.36,68.06
+Himachal Pradesh,2025,2,February,Winter,8.13,71.38,66.68
+Himachal Pradesh,2025,3,March,Summer,11.85,56.66,63.86
+Himachal Pradesh,2025,4,April,Summer,17.28,28.05,49.13
+Himachal Pradesh,2025,5,May,Summer,22.59,21.06,46.2
+Himachal Pradesh,2025,6,June,Monsoon,23.57,58.83,50.93
+Himachal Pradesh,2025,7,July,Monsoon,22.26,98.86,73.42
+Himachal Pradesh,2025,8,August,Monsoon,19.69,115.28,74.61
+Himachal Pradesh,2025,9,September,Monsoon,19.18,74.35,69.76
+Himachal Pradesh,2025,10,October,Post-Monsoon,14.91,25.86,61.25
+Himachal Pradesh,2025,11,November,Post-Monsoon,8.99,11.19,53.59
+Himachal Pradesh,2025,12,December,Winter,4.5,58.55,70.08
+Haryana,2023,1,January,Winter,13.87,25.26,71.4
+Haryana,2023,2,February,Winter,14.94,17.94,63.34
+Haryana,2023,3,March,Summer,20.77,12.49,50.98
+Haryana,2023,4,April,Summer,29.71,10.39,40.33
+Haryana,2023,5,May,Summer,35.43,14.29,29.36
+Haryana,2023,6,June,Monsoon,38.86,26.99,31.1
+Haryana,2023,7,July,Monsoon,35.02,148.85,65.72
+Haryana,2023,8,August,Monsoon,32.26,141.87,68.62
+Haryana,2023,9,September,Monsoon,30.5,57.26,55.24
+Haryana,2023,10,October,Post-Monsoon,28.0,12.96,44.18
+Haryana,2023,11,November,Post-Monsoon,19.4,6.32,49.59
+Haryana,2023,12,December,Winter,13.79,24.47,71.42
+Haryana,2024,1,January,Winter,12.06,29.54,71.58
+Haryana,2024,2,February,Winter,15.95,15.6,59.81
+Haryana,2024,3,March,Summer,22.68,14.97,49.37
+Haryana,2024,4,April,Summer,29.69,9.27,32.59
+Haryana,2024,5,May,Summer,35.33,11.72,30.51
+Haryana,2024,6,June,Monsoon,38.47,44.59,27.69
+Haryana,2024,7,July,Monsoon,32.67,139.09,62.62
+Haryana,2024,8,August,Monsoon,31.24,217.66,67.5
+Haryana,2024,9,September,Monsoon,30.32,92.45,59.5
+Haryana,2024,10,October,Post-Monsoon,27.83,11.09,43.88
+Haryana,2024,11,November,Post-Monsoon,18.6,3.69,56.06
+Haryana,2024,12,December,Winter,12.92,20.39,67.11
+Haryana,2025,1,January,Winter,12.54,31.0,67.22
+Haryana,2025,2,February,Winter,16.49,25.56,64.6
+Haryana,2025,3,March,Summer,23.31,10.97,49.19
+Haryana,2025,4,April,Summer,28.28,9.11,40.81
+Haryana,2025,5,May,Summer,34.27,16.39,24.98
+Haryana,2025,6,June,Monsoon,38.2,34.24,36.72
+Haryana,2025,7,July,Monsoon,34.33,145.55,61.14
+Haryana,2025,8,August,Monsoon,30.95,146.16,67.51
+Haryana,2025,9,September,Monsoon,32.05,82.94,60.23
+Haryana,2025,10,October,Post-Monsoon,25.84,18.24,46.23
+Haryana,2025,11,November,Post-Monsoon,18.7,5.62,52.44
+Haryana,2025,12,December,Winter,12.75,19.5,67.85
+Goa,2023,1,January,Winter,25.0,6.34,75.5
+Goa,2023,2,February,Winter,27.51,2.93,69.12
+Goa,2023,3,March,Summer,29.45,3.08,63.62
+Goa,2023,4,April,Summer,31.04,17.76,69.59
+Goa,2023,5,May,Summer,30.66,58.59,72.01
+Goa,2023,6,June,Monsoon,28.28,439.35,86.3
+Goa,2023,7,July,Monsoon,27.77,859.89,89.05
+Goa,2023,8,August,Monsoon,28.13,589.32,93.71
+Goa,2023,9,September,Monsoon,26.22,271.81,91.85
+Goa,2023,10,October,Post-Monsoon,28.82,85.96,79.65
+Goa,2023,11,November,Post-Monsoon,27.89,37.37,80.39
+Goa,2023,12,December,Winter,25.99,7.63,75.57
+Goa,2024,1,January,Winter,26.97,4.64,74.76
+Goa,2024,2,February,Winter,28.39,2.47,70.23
+Goa,2024,3,March,Summer,28.36,3.53,68.78
+Goa,2024,4,April,Summer,31.4,17.68,68.96
+Goa,2024,5,May,Summer,33.25,50.99,71.58
+Goa,2024,6,June,Monsoon,29.59,646.78,86.17
+Goa,2024,7,July,Monsoon,28.07,1057.13,89.77
+Goa,2024,8,August,Monsoon,28.45,376.52,87.02
+Goa,2024,9,September,Monsoon,26.05,346.19,88.54
+Goa,2024,10,October,Post-Monsoon,26.96,115.7,85.15
+Goa,2024,11,November,Post-Monsoon,26.75,36.88,83.04
+Goa,2024,12,December,Winter,26.02,12.8,73.18
+Goa,2025,1,January,Winter,27.45,5.5,73.35
+Goa,2025,2,February,Winter,26.0,3.69,69.27
+Goa,2025,3,March,Summer,27.99,2.12,68.6
+Goa,2025,4,April,Summer,31.08,16.97,73.9
+Goa,2025,5,May,Summer,30.74,56.94,71.87
+Goa,2025,6,June,Monsoon,30.07,655.29,88.41
+Goa,2025,7,July,Monsoon,27.63,755.32,91.71
+Goa,2025,8,August,Monsoon,27.96,468.27,88.58
+Goa,2025,9,September,Monsoon,26.98,335.15,85.35
+Goa,2025,10,October,Post-Monsoon,27.02,135.27,87.26
+Goa,2025,11,November,Post-Monsoon,26.8,25.32,76.42
+Goa,2025,12,December,Winter,25.54,9.7,76.49
